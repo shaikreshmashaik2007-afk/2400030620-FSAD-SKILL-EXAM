@@ -1,0 +1,5 @@
+{
+  "name": "Ticket HQL Management System",
+  "description": "A ticket management system implementing persistent object insertion and HQL-style updates using positional parameters.",
+  "requestFramePermissions": []
+}
